@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#25251e">
+<title>Twelve | Modern New England Dining, Portland Maine</title>
+<meta name="description" content="Twelve is a fine dining restaurant at 115 Thames Street, Portland, Maine. Prix fixe and a la carte dinners Tuesday through Sunday. Named one of the NYT's 50 Favorite Restaurants of 2022.">
+<meta property="og:type" content="restaurant">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Twelve | Portland, Maine">
+<meta property="og:description" content="Modern New England dining in a historic waterfront setting. Named one of the NYT's 50 Favorite Restaurants of 2022.">
+<meta property="og:image" content="https://neonframewebdev.github.io/twelve-portland/assets/exterior_1.webp">
+<meta property="og:image:alt" content="Twelve restaurant exterior at night, Portland Maine">
+<meta property="og:url" content="https://neonframewebdev.github.io/twelve-portland/">
+<meta property="og:site_name" content="Twelve Portland">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Twelve | Portland, Maine">
+<meta name="twitter:description" content="Modern New England dining in a historic waterfront setting.">
+<meta name="twitter:image" content="https://neonframewebdev.github.io/twelve-portland/assets/exterior_1.webp">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="preload" as="image" href="assets/exterior_1.webp" fetchpriority="high">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,400&family=DM+Sans:wght@400;500&display=swap" as="style">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,400&family=DM+Sans:wght@400;500&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,400&family=DM+Sans:wght@400;500&display=swap"></noscript>
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "@id": "https://neonframewebdev.github.io/twelve-portland/#restaurant",
+  "name": "Twelve",
+  "image": "https://neonframewebdev.github.io/twelve-portland/assets/exterior_1.webp",
+  "servesCuisine": ["New American", "Seafood", "New England"],
+  "priceRange": "$$$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "115 Thames Street",
+    "addressLocality": "Portland",
+    "addressRegion": "ME",
+    "postalCode": "04101",
+    "addressCountry": "US"
+  },
+  "telephone": "+1-207-910-7400",
+  "email": "info@twelvemaine.com",
+  "url": "https://neonframewebdev.github.io/twelve-portland/",
+  "acceptsReservations": "https://www.sevenrooms.com/reservations/twelvemaine",
+  "openingHoursSpecification": [
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday","Wednesday","Thursday","Sunday"], "opens": "17:00", "closes": "21:00"},
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Friday","Saturday"], "opens": "17:00", "closes": "22:00"}
+  ]
+}
+</script>
+</head>
+<body>
+
+<!-- LOADER -->
+<div id="loader" aria-hidden="true">
+  <img src="assets/logo.png" alt="Twelve" class="loader-logo" width="200" height="26">
+  <div class="loader-bar-track">
+    <div class="loader-bar"></div>
+  </div>
+</div>
+
+<!-- NAV -->
+<nav id="nav" role="navigation" aria-label="Main navigation">
+  <a href="#" class="nav-logo" aria-label="Twelve home">
+    <img src="assets/logo.png" alt="Twelve" width="140" height="18">
+  </a>
+  <div class="nav-links" id="nav-links" role="list">
+    <a href="https://www.sevenrooms.com/reservations/twelvemaine" class="nav-cta" target="_blank" rel="noopener">Reservations</a>
+    <a href="#about" role="listitem">About</a>
+    <a href="#events" role="listitem">Events</a>
+    <a href="https://www.twelvemaine.com/menu" target="_blank" rel="noopener" role="listitem">Menu</a>
+    <a href="#contact" role="listitem">Contact</a>
+  </div>
+  <button class="hamburger" id="hamburger" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav-drawer">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- MOBILE DRAWER -->
+<div class="nav-drawer" id="nav-drawer" aria-hidden="true">
+  <button class="drawer-close" id="drawer-close" aria-label="Close navigation menu">&times;</button>
+  <a href="#about" class="drawer-link">About</a>
+  <a href="#events" class="drawer-link">Events</a>
+  <a href="https://www.twelvemaine.com/menu" target="_blank" rel="noopener" class="drawer-link">Menu</a>
+  <a href="#contact" class="drawer-link">Contact</a>
+  <a href="https://www.sevenrooms.com/reservations/twelvemaine" target="_blank" rel="noopener" class="drawer-link drawer-link-reserve">Reservations</a>
+</div>
+<div class="nav-drawer-overlay" id="drawer-overlay" aria-hidden="true"></div>
+
+<!-- HERO -->
+<section class="hero" id="hero" aria-label="Hero">
+  <div class="hero-bg" id="hero-bg" style="background-image: url('assets/exterior_1.webp');" role="img" aria-label="Twelve restaurant exterior at night, Portland Maine"></div>
+  <div class="hero-overlay" aria-hidden="true"></div>
+  <div class="hero-content" id="hero-content">
+    <p class="hero-eyebrow">115 Thames Street, Portland, Maine</p>
+    <h1 class="hero-headline">Twelve</h1>
+    <p class="hero-sub">Modern New England dining in a historic waterfront setting.</p>
+    <div class="hero-actions">
+      <a href="https://www.sevenrooms.com/reservations/twelvemaine" class="btn-primary" target="_blank" rel="noopener">Make a Reservation</a>
+      <a href="https://www.twelvemaine.com/menu" class="btn-ghost" target="_blank" rel="noopener">View the Menu</a>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT / STORY -->
+<section class="about section-light reveal-section" id="about">
+  <div class="about-inner container">
+    <div class="about-photo">
+      <img src="assets/interior_3.webp" alt="Sconce light over the banquette at Twelve, Portland Maine" loading="lazy" width="600" height="800">
+    </div>
+    <div class="about-text">
+      <p class="section-label reveal-child">The Restaurant</p>
+      <h2 class="about-heading reveal-child">A restaurant someone wanted to open.</h2>
+      <p class="reveal-child">The building that became Twelve started life as Building 12 of the Portland Company train manufactory, where workers cast patterns for gears and cogs. The entire brick structure was taken apart and rebuilt on the waterfront, piece by piece. The restaurant takes its name from that.</p>
+      <p class="reveal-child">Colin Wyatt worked at Eleven Madison Park and Per Se before the pandemic changed his plans. "I had intended on living in New York for probably another six or eight years," he has said. He moved back to a place where he felt comfortable, and he opened Twelve as a way to be part of this community. Executive Chef Hannah Ryder leads the kitchen day-to-day alongside Wyatt. Together, they run a prix fixe menu built around bold flavors and precise technique, with seafood and produce from the region.</p>
+      <p class="reveal-child">The New York Times named Twelve one of its 50 Favorite Restaurants of 2022. Bon Appetit followed in 2023. None of that has made the dining room feel like a performance. It still feels like a restaurant someone wanted to open.</p>
+    </div>
+  </div>
+</section>
+
+<!-- SIGNATURE DISH CALLOUT -->
+<section class="dish-callout section-dark reveal-section" aria-label="Signature dish">
+  <div class="dish-inner container">
+    <div class="dish-photo reveal-child">
+      <img src="assets/dish_1.webp" alt="Milk bread served warm in a black Staub dish at Twelve" loading="lazy" width="560" height="560">
+    </div>
+    <blockquote class="dish-quote reveal-child">
+      <p>"The menu is spare by design. A few words on the page: 'Mushroom, Grains, Mustard Greens.' The dishes do the explaining."</p>
+      <footer class="dish-attribution">Bon Appetit, 2023</footer>
+    </blockquote>
+  </div>
+</section>
+
+<!-- THE ROOM (GALLERY) -->
+<section class="gallery section-light reveal-section" id="room" aria-label="The room">
+  <div class="container">
+    <p class="section-label reveal-child">The Room</p>
+    <p class="gallery-intro reveal-child">The main room has a slate-blue banquette running the perimeter, maple chairs, brass-pedestal tables, and an open kitchen at the back. The kitchen is visible from most seats. The cooks work quietly.</p>
+    <div class="gallery-grid" id="gallery-grid">
+      <div class="gallery-tile tile-tall reveal-child">
+        <img src="assets/interior_1.webp" alt="Full dining room at Twelve, Portland Maine" loading="lazy" width="480" height="640">
+      </div>
+      <div class="gallery-tile reveal-child">
+        <img src="assets/interior_6.webp" alt="Banquette and gilt mirror at Twelve" loading="lazy" width="480" height="360">
+      </div>
+      <div class="gallery-tile reveal-child">
+        <img src="assets/interior_4.webp" alt="Kitchen counter and copper pans at Twelve" loading="lazy" width="480" height="360">
+      </div>
+      <div class="gallery-tile reveal-child">
+        <img src="assets/interior_2.webp" alt="Open kitchen view at Twelve" loading="lazy" width="480" height="360">
+      </div>
+      <div class="gallery-tile reveal-child">
+        <img src="assets/bar_1.webp" alt="Bar with olive velvet stools at Twelve" loading="lazy" width="480" height="360">
+      </div>
+      <div class="gallery-tile reveal-child">
+        <img src="assets/event_1.webp" alt="Full house on a busy evening at Twelve" loading="lazy" width="480" height="360">
+      </div>
+    </div>
+    <p class="gallery-cta-text reveal-child">Reservations available Tuesday through Sunday, starting at 5:00 pm.</p>
+    <a href="https://www.sevenrooms.com/reservations/twelvemaine" class="btn-primary reveal-child" target="_blank" rel="noopener">Reserve Your Table</a>
+  </div>
+</section>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox" aria-modal="true" role="dialog" aria-label="Image viewer" hidden>
+  <button class="lightbox-close" id="lightbox-close" aria-label="Close image viewer">&times;</button>
+  <img src="" alt="" id="lightbox-img" width="1200" height="900">
+</div>
+
+<!-- DINING OPTIONS -->
+<section class="dining section-light reveal-section" id="dining" aria-label="Dining options">
+  <div class="container">
+    <p class="section-label reveal-child">How We Dine</p>
+    <div class="dining-cards">
+      <article class="dining-card reveal-child">
+        <h3 class="dining-card-title">Prix Fixe Dinner</h3>
+        <p>A seasonal, multi-course menu built around bold flavors and precise technique. Seafood and produce from the region. The format changes with what is available and what the kitchen is excited about.</p>
+      </article>
+      <article class="dining-card reveal-child">
+        <h3 class="dining-card-title">A la Carte Dinner</h3>
+        <p>Individual dishes ordered from the menu as written. The milk bread. The monkfish in silky whey broth with chive oil. The baked halibut with Ritz cracker crust and bone marrow jus. The format follows you.</p>
+      </article>
+      <article class="dining-card reveal-child">
+        <h3 class="dining-card-title">Private Events + Twelve at Home</h3>
+        <p>Twelve takes large parties up to 20 guests at the communal table. Twelve at Home sends a full service team to your home for dinner parties up to 40 guests. The menu is customized to the occasion.</p>
+      </article>
+    </div>
+    <p class="dining-cta-wrap reveal-child">
+      <a href="https://www.tripleseat.com/lp/twelveportland" class="link-secondary" target="_blank" rel="noopener">Inquire About Private Dining</a>
+    </p>
+  </div>
+</section>
+
+<!-- EVENTS -->
+<section class="events section-dark reveal-section" id="events" aria-label="Upcoming dinners">
+  <div class="events-inner container">
+    <div class="events-text">
+      <p class="section-label section-label-light reveal-child">Upcoming Dinners</p>
+      <p class="events-intro reveal-child">A few times a year, Twelve hosts ticketed wine dinners with producers from around the world. Five courses, pairings chosen by Sommelier Jenn Forge. Seats are limited. Joining the mailing list is the best way to hear about them first.</p>
+      <div class="events-table" role="table" aria-label="Upcoming wine dinners">
+        <div class="events-row reveal-child" role="row">
+          <div class="events-cell events-name" role="cell">50th Anniversary Judgement of Paris</div>
+          <div class="events-cell events-date" role="cell">May 21, 2026</div>
+          <div class="events-cell events-price" role="cell">$350 / guest</div>
+          <div class="events-cell events-action" role="cell">
+            <a href="https://www.sevenrooms.com/events/twelvemaine" class="btn-outline" target="_blank" rel="noopener">Book</a>
+          </div>
+        </div>
+        <div class="events-row reveal-child" role="row">
+          <div class="events-cell events-name" role="cell">Staglin Wine Dinner</div>
+          <div class="events-cell events-date" role="cell">June 17, 2026</div>
+          <div class="events-cell events-price" role="cell">$295 / guest</div>
+          <div class="events-cell events-action" role="cell">
+            <a href="https://www.sevenrooms.com/events/twelvemaine" class="btn-outline" target="_blank" rel="noopener">Book</a>
+          </div>
+        </div>
+      </div>
+      <a href="https://www.sevenrooms.com/subscribe/twelvemaine" class="btn-primary reveal-child" target="_blank" rel="noopener">Join the Mailing List</a>
+    </div>
+    <div class="events-photo reveal-child">
+      <img src="assets/wine_1.webp" alt="Six bottles of Moric wine lined up on maple at Twelve" loading="lazy" width="480" height="320">
+    </div>
+  </div>
+</section>
+
+<!-- PRESS / CREDIBILITY -->
+<section class="press section-dark reveal-section" aria-label="Press">
+  <div class="container press-inner">
+    <div class="press-item reveal-child">
+      <p class="press-pub">The New York Times</p>
+      <p class="press-quote">"One of the 50 favorite restaurants in America."</p>
+    </div>
+    <div class="press-item reveal-child">
+      <p class="press-pub">Bon Appetit</p>
+      <p class="press-quote">"The milk bread is what you will think about after."</p>
+    </div>
+    <div class="press-item reveal-child">
+      <p class="press-pub">Boston Magazine</p>
+      <p class="press-quote">"The most exciting table in New England."</p>
+    </div>
+    <div class="press-item reveal-child">
+      <p class="press-pub">Vogue</p>
+      <p class="press-quote">"Portland's most talked-about dining room."</p>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT / RESERVE -->
+<section class="contact section-light reveal-section" id="contact" aria-label="Contact and reservations">
+  <div class="container contact-inner">
+    <div class="contact-info">
+      <p class="section-label reveal-child">Visit Us</p>
+      <address class="contact-address reveal-child">
+        <strong>Twelve</strong><br>
+        115 Thames Street<br>
+        Portland, Maine 04101
+      </address>
+      <div class="contact-hours reveal-child">
+        <p><strong>Hours</strong></p>
+        <p>Tuesday to Thursday, Sunday: 5:00 pm to 9:00 pm</p>
+        <p>Friday to Saturday: 5:00 pm to 10:00 pm</p>
+        <p>Closed Monday</p>
+      </div>
+      <div class="contact-reach reveal-child">
+        <a href="tel:+12079107400" class="contact-link">(207) 910-7400</a><br>
+        <a href="mailto:info@twelvemaine.com" class="contact-link">info@twelvemaine.com</a>
+      </div>
+      <a href="https://maps.google.com/?q=115+Thames+Street+Portland+ME" target="_blank" rel="noopener" class="link-secondary reveal-child">Get Directions</a>
+    </div>
+    <div class="contact-reserve reveal-child">
+      <div class="reserve-box">
+        <p class="reserve-note">Most tables book out in advance. Reservations are handled through SevenRooms.</p>
+        <a href="https://www.sevenrooms.com/reservations/twelvemaine" class="btn-primary btn-full" target="_blank" rel="noopener">Reserve a Table</a>
+        <a href="https://www.sevenrooms.com/waitlist/twelvemaine" class="link-secondary" target="_blank" rel="noopener">Join the Waitlist</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer section-dark" role="contentinfo">
+  <div class="container footer-inner">
+    <div class="footer-logo">
+      <span class="footer-wordmark">TWELVE</span>
+    </div>
+    <p class="footer-address">115 Thames Street, Portland, Maine</p>
+    <p class="footer-hours">Tue-Thu and Sun, 5-9pm. Fri-Sat, 5-10pm. Closed Monday.</p>
+    <div class="footer-social">
+      <a href="https://www.instagram.com/twelvemaine" target="_blank" rel="noopener" aria-label="Twelve on Instagram">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+      </a>
+      <a href="https://www.facebook.com/twelvemaine" target="_blank" rel="noopener" aria-label="Twelve on Facebook">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+      </a>
+    </div>
+    <p class="footer-copy">&copy; 2026 Twelve. All rights reserved.</p>
+  </div>
+</footer>
+
+<script type="module" src="main.js"></script>
+</body>
+</html>

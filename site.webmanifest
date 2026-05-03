@@ -1,0 +1,10 @@
+{
+  "name": "Twelve Portland",
+  "short_name": "Twelve",
+  "icons": [
+    { "src": "apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
+  ],
+  "theme_color": "#25251e",
+  "background_color": "#25251e",
+  "display": "browser"
+}
